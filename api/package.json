@@ -1,1 +1,9 @@
-{"name":"t","version":"1.0.0"}
+{
+  "name": "geschenke-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API für die Geschenke-Runde (Azure Functions, Node 20)",
+  "engines": {
+    "node": ">=18"
+  }
+}
