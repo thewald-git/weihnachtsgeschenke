@@ -1,0 +1,8 @@
+{
+  "name": "geschenke-runde",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Geschenke-Runde: Ideen sammeln, mit Punkten bewerten, Favoriten finden. Ohne Login.",
+  "scripts": { "start": "node dev-server.js", "test": "node --test test/api.test.js" },
+  "engines": { "node": ">=18" }
+}
